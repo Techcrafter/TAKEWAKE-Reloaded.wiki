@@ -1,3 +1,5 @@
+[Back to Home](https://github.com/Techcrafter/TAKEWAKE-Reloaded/wiki)
+
 ## Descriptions of the different files
 ### [main directory]
 build.sh - Shell script which builds the operating system
@@ -41,3 +43,5 @@ terminal.h - Header for 'terminal.c'
 ### TAKEWAKE-Reloaded/
 boot/kernel.bin - Compiled kernel
 boot/grub/grub.cfg - Configuration for GRUB
+
+[Back to Home](https://github.com/Techcrafter/TAKEWAKE-Reloaded/wiki)

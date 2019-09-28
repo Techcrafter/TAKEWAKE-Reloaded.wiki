@@ -1,6 +1,6 @@
 [Back to Home](https://github.com/Techcrafter/TAKEWAKE-Reloaded/wiki)
 
-## Descriptions of the different files
+## Description of the different files
 ### [main directory]
 build.sh - Shell script which builds the operating system
 LICENSE - License file

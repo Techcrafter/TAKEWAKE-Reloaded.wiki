@@ -11,6 +11,8 @@
 
 ### modules/interface.c
 
+### modules/sound.c
+
 ### modules/string.c
 
 ### modules/system.c

@@ -30,6 +30,10 @@ interface.c - Manager for interface itself and different elements like buttons w
 
 interface.h - Header for 'interface.c'
 
+sound.c - Driver for built in speaker sound
+
+sound.h - Header for sound.c
+
 string.c - Different functions with strings
 
 string.h - Header for 'string.c'

@@ -30,9 +30,13 @@ interface.c - Manager for interface itself and different elements like buttons w
 
 interface.h - Header for 'interface.c'
 
+random.c - Contains functions for generating random numbers
+
+random.h - Header for 'random.c'
+
 sound.c - Driver for built in speaker sound
 
-sound.h - Header for sound.c
+sound.h - Header for 'sound.c'
 
 string.c - Different functions with strings
 
